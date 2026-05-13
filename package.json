@@ -1,0 +1,9 @@
+{
+  "name": "hangman",
+  "version": "1.0.0",
+  "description": "Simple Hangman game using Node.js core APIs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
